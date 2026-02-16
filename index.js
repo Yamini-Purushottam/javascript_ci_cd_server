@@ -70,6 +70,10 @@ app.post("/users", (req, res) => {
 app.get("/users", (req, res) => {
     res.send(users);
 });
+app.get("/users123", (req, res) => {
+    res.send(users);
+});
+
 
 // GET - Single user
 app.get("/users/:id", (req, res) => {
